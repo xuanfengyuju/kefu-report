@@ -1,0 +1,52 @@
+[
+  {
+    "id": "sample_01",
+    "channel": "在线",
+    "agent": "小王",
+    "turns": [
+      {"role": "user", "content": "耳机左耳没声音，能退款吗？"},
+      {"role": "agent", "content": "在质保期内，我帮您发起退款申请。"},
+      {"role": "user", "content": "好的，谢谢"}
+    ]
+  },
+  {
+    "id": "sample_02",
+    "channel": "在线",
+    "agent": "小李",
+    "turns": [
+      {"role": "user", "content": "快递显示签收但我没收到"},
+      {"role": "agent", "content": "我帮您联系快递公司核实。"},
+      {"role": "user", "content": "好吧，快一点"}
+    ]
+  },
+  {
+    "id": "sample_03",
+    "channel": "电话",
+    "agent": "小张",
+    "turns": [
+      {"role": "user", "content": "账号异地登录了，我该怎么办"},
+      {"role": "agent", "content": "建议立即修改密码并开启二次验证。"},
+      {"role": "user", "content": "好的马上去改"}
+    ]
+  },
+  {
+    "id": "sample_04",
+    "channel": "在线",
+    "agent": "小李",
+    "turns": [
+      {"role": "user", "content": "等半天没人理！！我要投诉！！"},
+      {"role": "agent", "content": "非常抱歉，我直接帮您处理。"},
+      {"role": "user", "content": "行吧，赶紧"}
+    ]
+  },
+  {
+    "id": "sample_05",
+    "channel": "在线",
+    "agent": "小王",
+    "turns": [
+      {"role": "user", "content": "优惠券用不了怎么回事"},
+      {"role": "agent", "content": "需要满200元且限服装类使用。"},
+      {"role": "user", "content": "那我再加一件衣服"}
+    ]
+  }
+]
